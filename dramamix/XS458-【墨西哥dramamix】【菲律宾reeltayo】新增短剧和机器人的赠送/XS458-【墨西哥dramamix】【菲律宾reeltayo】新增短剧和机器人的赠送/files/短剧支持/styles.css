@@ -1306,42 +1306,37 @@
   position:absolute;
   left:0px;
   top:0px;
-  width:95px;
-  height:20px;
+  width:52px;
+  height:12px;
   background:inherit;
-  background-color:rgba(255, 255, 255, 1);
-  box-sizing:border-box;
-  border-width:1px;
-  border-style:solid;
-  border-color:rgba(215, 215, 215, 1);
-  border-radius:5px;
+  background-color:rgba(255, 255, 255, 0);
+  border:none;
+  border-radius:0px;
   -moz-box-shadow:none;
   -webkit-box-shadow:none;
   box-shadow:none;
   font-size:11px;
-  color:#D7D7D7;
 }
 #u63 {
   border-width:0px;
   position:absolute;
-  left:389px;
-  top:1132px;
-  width:95px;
-  height:20px;
+  left:189px;
+  top:1172px;
+  width:52px;
+  height:12px;
   display:flex;
   font-size:11px;
-  color:#D7D7D7;
 }
 #u63 .text {
   position:absolute;
-  align-self:center;
-  padding:2px 2px 2px 2px;
+  align-self:flex-start;
+  padding:0px 0px 0px 0px;
   box-sizing:border-box;
   width:100%;
 }
 #u63_text {
   border-width:0px;
-  word-wrap:break-word;
+  white-space:nowrap;
   text-transform:none;
 }
 #u64_div {
@@ -1349,8 +1344,8 @@
   position:absolute;
   left:0px;
   top:0px;
-  width:52px;
-  height:12px;
+  width:123px;
+  height:15px;
   background:inherit;
   background-color:rgba(255, 255, 255, 0);
   border:none;
@@ -1363,10 +1358,10 @@
 #u64 {
   border-width:0px;
   position:absolute;
-  left:189px;
-  top:1172px;
-  width:52px;
-  height:12px;
+  left:195px;
+  top:1456px;
+  width:123px;
+  height:15px;
   display:flex;
   font-size:11px;
 }
@@ -1378,44 +1373,6 @@
   width:100%;
 }
 #u64_text {
-  border-width:0px;
-  white-space:nowrap;
-  text-transform:none;
-}
-#u65_div {
-  border-width:0px;
-  position:absolute;
-  left:0px;
-  top:0px;
-  width:123px;
-  height:15px;
-  background:inherit;
-  background-color:rgba(255, 255, 255, 0);
-  border:none;
-  border-radius:0px;
-  -moz-box-shadow:none;
-  -webkit-box-shadow:none;
-  box-shadow:none;
-  font-size:11px;
-}
-#u65 {
-  border-width:0px;
-  position:absolute;
-  left:195px;
-  top:1456px;
-  width:123px;
-  height:15px;
-  display:flex;
-  font-size:11px;
-}
-#u65 .text {
-  position:absolute;
-  align-self:flex-start;
-  padding:0px 0px 0px 0px;
-  box-sizing:border-box;
-  width:100%;
-}
-#u65_text {
   border-width:0px;
   white-space:nowrap;
   text-transform:none;
