@@ -49,366 +49,142 @@
     <div id="base" class="">
 
       <!-- Unnamed (矩形) -->
-      <div id="u516" class="ax_default box_2">
-        <div id="u516_div" class=""></div>
-        <div id="u516_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u517" class="ax_default box_2">
-        <div id="u517_div" class=""></div>
-        <div id="u517_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u518" class="ax_default label1">
-        <div id="u518_div" class=""></div>
-        <div id="u518_text" class="text ">
-          <p><span>XS461-【dramamix】新增数据看板</span></p>
-        </div>
-      </div>
-
-      <!-- 库存名称 (组合) -->
-      <div id="u519" class="ax_default" data-label="库存名称" data-left="320" data-top="25" data-width="80" data-height="30">
-
-        <!-- Unnamed (矩形) -->
-        <div id="u520" class="ax_default primary_button">
-          <div id="u520_div" class=""></div>
-          <div id="u520_text" class="text ">
-            <p><span>更新说明</span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- 库存名称 (组合) -->
-      <div id="u521" class="ax_default" data-label="库存名称" data-left="400" data-top="25" data-width="80" data-height="30">
-
-        <!-- Unnamed (矩形) -->
-        <div id="u522" class="ax_default primary_button">
-          <div id="u522_div" class=""></div>
-          <div id="u522_text" class="text ">
-            <p><span>原型文档</span></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u523" class="ax_default box_2">
-        <div id="u523_div" class=""></div>
-        <div id="u523_text" class="text ">
-          <p><span>XS461.261203.172023</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u524" class="ax_default _说明内容">
-        <div id="u524_div" class=""></div>
-        <div id="u524_text" class="text ">
-          <p><span>新增一个客户端的数据看板</span></p><p><span>- 该数据看板为</span></p><p><span>&nbsp; - 客户端页面</span></p><p><span>&nbsp; - 需要单独的链接，在客户端上没有入口</span></p><p><span>&nbsp;&nbsp;&nbsp; - 不开放给普通用户，只有特定用户才能看到</span></p><p><span>- 需要能实时更新数据</span></p><p><span>&nbsp; - 不能存在延迟</span></p><p><span>- 具体功能和统计数据如下：</span></p><p><span>客户端</span></p><p><span>登录</span></p><p><span>使用用户的账号登录，登录后</span></p><p><span>- 如果有权限，则进入数据看板</span></p><p><span>&nbsp; - 如果用户在查看过程中，管理员关闭了该用户的权限，则页面需要立即显示为：暂无权限，请联系管理员 的页面</span></p><p><span>&nbsp;&nbsp;&nbsp; - 需要立即显示，不是刷新或筛选或点击列表才显示</span></p><p><span>- 如果没有权限，则提示：暂无权限，请联系管理员 的页面</span></p><p><span>筛选</span></p><p><span>1. UID：默认全部</span></p><p><span>&nbsp; - 当为全部时</span></p><p><span>&nbsp;&nbsp;&nbsp; - 统计并显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 该UID下级内所有的用户的数据</span></p><p><span>&nbsp;&nbsp;&nbsp; - 不统计显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 非该UID链条中的用户</span></p><p><span>&nbsp; - 输入具体的UID时</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID存在，且为操作用户下级之内的UID</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 统计并显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 所输入UID中，所输入的UID中，下级内所有用户的数据</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 层级的起点计算从操作用户的UID算起，并非从输入的UID算起</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 数据统计的计算日期起点从输入的UID算起，并非操作用户的UID算起</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 未输入UID时，从操作用户的UID算起</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID存在，不属于操作用户的下级链条</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 提示：只能查看查询自己团队内的数据</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID不存在</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 提示：只能查看查询自己团队内的数据</span></p><p><span>2. 时间</span></p><p><span>&nbsp; - 默认为全部</span></p><p><span>&nbsp; - 可选择具体的某个日期段进行查看</span></p><p><span>&nbsp;&nbsp;&nbsp; - 格式为：DD/MM/YYYY</span></p><p><span>数据看板</span></p><p><span>1. 所输入的UID、昵称、下级层级、支持等级、上级UID、裂变层级</span></p><p><span>&nbsp; - 上级UID需提供复制按钮</span></p><p><span>2. 个人数据，数据仅为所输入的UID</span></p><p><span>&nbsp; - 累计支持金额：该UID从注册到所选日期的累计支持金额</span></p><p><span>&nbsp; - 今日支持金额：该UID在所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计充值金额：该UID从注册到所选日期的累计充值金额</span></p><p><span>&nbsp; - 今日充值金额：该UID在所选日期的累计充值金额</span></p><p><span>&nbsp; - 累计提现金额：该UID从注册到所选日期的累计提现金额</span></p><p><span>&nbsp; - 今日提现金额：该UID在所选日期的累计提现金额</span></p><p><span>3. 团队数据，团队数据包括所输入的UID</span></p><p><span>&nbsp; - 用户总数：从操作用户算起，下级团队内的用户总数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 直接下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 二级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 三级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 四级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 五级下级人数</span></p><p><span>&nbsp; - 今日新增用户数：从操作用户算起，下级团队内新增的用户数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 直接下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 二级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 三级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 四级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 五级下级人数</span></p><p><span>&nbsp; - 累计支持：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计支持金额</span></p><p><span>&nbsp; - 今日支持：所输入的UID的团队内，所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计充值：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计充值金额</span></p><p><span>&nbsp; - 今日充值：所输入的UID的团队内，所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计提现：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计提现成功的金额</span></p><p><span>&nbsp; - 今日提现：所输入的UID的团队内，所选日期的累计提现成功金额</span></p><p><span>&nbsp; - 点击累计提现、今日提现，跳转到提现数据详情页，查看提现用户的用户详情</span></p><p><span>&nbsp;&nbsp;&nbsp; - 提现数据详情页</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 筛选</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 输入具体的UID可查看具体的用户</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 如果从个人数据的提现金额里点进来，直接筛选出在数据看板上筛选所输入的UID</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 列表</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 上级UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 注册时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - VIP状态</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - VIP到期时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 是否正在支持</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 总充值</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 总提现</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 提现中</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 通用硬币余额</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 冻结硬币</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 体验硬币余额</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总数</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总硬币数</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 正在生效支持硬币数（硬币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总硬币分红（硬币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 活跃值</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（法币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（支持）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（看剧）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 团队等级</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 上次登陆时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持裂变增长率</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u525" class="ax_default box_2">
-        <div id="u525_div" class=""></div>
-        <div id="u525_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u526" class="ax_default box_2">
-        <div id="u526_div" class=""></div>
-        <div id="u526_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u527" class="ax_default refs-design-material">
-        <div id="u527_div" class=""></div>
-        <div id="u527_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u528" class="ax_default refs-design-material">
-        <div id="u528_div" class=""></div>
-        <div id="u528_text" class="text ">
-          <p><span>15:38</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (组合) -->
-      <div id="u529" class="ax_default" data-left="815" data-top="94" data-width="17" data-height="16">
-
-        <!-- Unnamed (图片 ) -->
-        <div id="u530" class="ax_default refs-design-material">
-          <img id="u530_img" class="img " src="images/数据看板/u62.png"/>
-          <div id="u530_text" class="text " style="display:none; visibility: hidden">
-            <p></p>
-          </div>
-        </div>
-
-        <!-- Unnamed (图片 ) -->
-        <div id="u531" class="ax_default refs-design-material">
-          <img id="u531_img" class="img " src="images/数据看板/u63.png"/>
-          <div id="u531_text" class="text " style="display:none; visibility: hidden">
-            <p></p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Unnamed (图片 ) -->
-      <div id="u532" class="ax_default refs-design-material">
-        <img id="u532_img" class="img " src="images/数据看板/u64.png"/>
-        <div id="u532_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (图片 ) -->
-      <div id="u533" class="ax_default refs-design-material">
-        <img id="u533_img" class="img " src="images/数据看板/u65.png"/>
-        <div id="u533_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (图片 ) -->
-      <div id="u534" class="ax_default refs-design-material">
-        <img id="u534_img" class="img " src="images/数据看板/u66.png"/>
-        <div id="u534_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u535" class="ax_default box_2">
-        <div id="u535_div" class=""></div>
-        <div id="u535_text" class="text ">
-          <p><span>&lt;&nbsp; &nbsp;&nbsp; 用户详情</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u536" class="ax_default box_2">
-        <div id="u536_div" class=""></div>
-        <div id="u536_text" class="text " style="display:none; visibility: hidden">
-          <p></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u537" class="ax_default label">
-        <div id="u537_div" class=""></div>
-        <div id="u537_text" class="text ">
-          <p><span>UID：123456</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u538" class="ax_default label">
-        <div id="u538_div" class=""></div>
-        <div id="u538_text" class="text ">
-          <p><span>上级UID：100001</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u539" class="ax_default box_2">
-        <div id="u539_div" class=""></div>
-        <div id="u539_text" class="text ">
-          <p><span>注册时间</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u540" class="ax_default box_2">
-        <div id="u540_div" class=""></div>
-        <div id="u540_text" class="text ">
-          <p><span>01/10/2026 10:28:36</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u541" class="ax_default box_2">
-        <div id="u541_div" class=""></div>
-        <div id="u541_text" class="text ">
-          <p><span>VIP状态</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u542" class="ax_default box_2">
-        <div id="u542_div" class=""></div>
-        <div id="u542_text" class="text ">
-          <p><span>月卡</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u543" class="ax_default box_2">
-        <div id="u543_div" class=""></div>
-        <div id="u543_text" class="text ">
-          <p><span>VIP到期时间</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
       <div id="u544" class="ax_default box_2">
         <div id="u544_div" class=""></div>
-        <div id="u544_text" class="text ">
-          <p><span>01/10/2027</span></p>
+        <div id="u544_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
       <div id="u545" class="ax_default box_2">
         <div id="u545_div" class=""></div>
-        <div id="u545_text" class="text ">
-          <p><span>是否正在支持</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u546" class="ax_default box_2">
-        <div id="u546_div" class=""></div>
-        <div id="u546_text" class="text ">
-          <p><span>是</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u547" class="ax_default box_2">
-        <div id="u547_div" class=""></div>
-        <div id="u547_text" class="text " style="display:none; visibility: hidden">
+        <div id="u545_text" class="text " style="display:none; visibility: hidden">
           <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u548" class="ax_default label">
-        <div id="u548_div" class=""></div>
-        <div id="u548_text" class="text ">
-          <p><span>总充值</span></p>
+      <div id="u546" class="ax_default label1">
+        <div id="u546_div" class=""></div>
+        <div id="u546_text" class="text ">
+          <p><span>XS461-【dramamix】新增数据看板</span></p>
+        </div>
+      </div>
+
+      <!-- 库存名称 (组合) -->
+      <div id="u547" class="ax_default" data-label="库存名称" data-left="320" data-top="25" data-width="80" data-height="30">
+
+        <!-- Unnamed (矩形) -->
+        <div id="u548" class="ax_default primary_button">
+          <div id="u548_div" class=""></div>
+          <div id="u548_text" class="text ">
+            <p><span>更新说明</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 库存名称 (组合) -->
+      <div id="u549" class="ax_default" data-label="库存名称" data-left="400" data-top="25" data-width="80" data-height="30">
+
+        <!-- Unnamed (矩形) -->
+        <div id="u550" class="ax_default primary_button">
+          <div id="u550_div" class=""></div>
+          <div id="u550_text" class="text ">
+            <p><span>原型文档</span></p>
+          </div>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u549" class="ax_default label">
-        <div id="u549_div" class=""></div>
-        <div id="u549_text" class="text ">
-          <p><span>10,000.00</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u550" class="ax_default label">
-        <div id="u550_div" class=""></div>
-        <div id="u550_text" class="text ">
-          <p><span>总提现</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u551" class="ax_default label">
+      <div id="u551" class="ax_default box_2">
         <div id="u551_div" class=""></div>
         <div id="u551_text" class="text ">
-          <p><span>6,500.00</span></p>
+          <p><span>XS461.261204.192710</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u552" class="ax_default label">
+      <div id="u552" class="ax_default _说明内容">
         <div id="u552_div" class=""></div>
         <div id="u552_text" class="text ">
-          <p><span>提现中</span></p>
+          <p><span>新增一个客户端的数据看板</span></p><p><span>- 该数据看板为</span></p><p><span>&nbsp; - 客户端页面</span></p><p><span>&nbsp; - 需要单独的链接，在客户端上没有入口</span></p><p><span>&nbsp;&nbsp;&nbsp; - 不开放给普通用户，只有特定用户才能看到</span></p><p><span>- 需要能实时更新数据</span></p><p><span>&nbsp; - 不能存在延迟</span></p><p><span>- 切换语言：在登录页和登录系统后的首页，在页面右上角增加西班牙语和中文的切换按钮</span></p><p><span>- 具体功能和统计数据如下：</span></p><p><span>客户端</span></p><p><span>登录</span></p><p><span>使用用户的账号登录，登录后</span></p><p><span>- 如果有权限，则进入数据看板</span></p><p><span>&nbsp; - 如果用户在查看过程中，管理员关闭了该用户的权限，则页面需要立即显示为：暂无权限，请联系管理员 的页面</span></p><p><span>&nbsp;&nbsp;&nbsp; - 需要立即显示，不是刷新或筛选或点击列表才显示</span></p><p><span>- 如果没有权限，则提示：暂无权限，请联系管理员 的页面</span></p><p><span>筛选</span></p><p><span>1. UID：默认全部</span></p><p><span>&nbsp; - 当为全部时</span></p><p><span>&nbsp;&nbsp;&nbsp; - 统计并显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 该UID下级内所有的用户的数据</span></p><p><span>&nbsp;&nbsp;&nbsp; - 不统计显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 非该UID链条中的用户</span></p><p><span>&nbsp; - 输入具体的UID时</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID存在，且为操作用户下级之内的UID</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 统计并显示</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 所输入UID中，所输入的UID中，下级内所有用户的数据</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 层级的起点计算从操作用户的UID算起，并非从输入的UID算起</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 数据统计的计算日期起点从输入的UID算起，并非操作用户的UID算起</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 未输入UID时，从操作用户的UID算起</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID存在，不属于操作用户的下级链条</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 提示：只能查看查询自己团队内的数据</span></p><p><span>&nbsp;&nbsp;&nbsp; - 如果UID不存在</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 提示：只能查看查询自己团队内的数据</span></p><p><span>2. 时间</span></p><p><span>&nbsp; - 默认为全部</span></p><p><span>&nbsp; - 可选择具体的某个日期段进行查看</span></p><p><span>&nbsp;&nbsp;&nbsp; - 格式为：DD/MM/YYYY</span></p><p><span>数据看板</span></p><p><span>1. 所输入的UID、昵称、下级层级、支持等级、上级UID、裂变层级</span></p><p><span>&nbsp; - 上级UID需提供复制按钮</span></p><p><span>2. 个人数据，数据仅为所输入的UID</span></p><p><span>&nbsp; - 累计支持金额：该UID从注册到所选日期的累计支持金额</span></p><p><span>&nbsp; - 今日支持金额：该UID在所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计充值金额：该UID从注册到所选日期的累计充值金额</span></p><p><span>&nbsp; - 今日充值金额：该UID在所选日期的累计充值金额</span></p><p><span>&nbsp; - 累计提现金额：该UID从注册到所选日期的累计提现金额</span></p><p><span>&nbsp; - 今日提现金额：该UID在所选日期的累计提现金额</span></p><p><span>3. 团队数据，团队数据包括所输入的UID</span></p><p><span>&nbsp; - 用户总数：从操作用户算起，下级团队内的用户总数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 直接下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 二级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 三级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 四级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 五级下级人数</span></p><p><span>&nbsp; - 今日新增用户数：从操作用户算起，下级团队内新增的用户数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 直接下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 二级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 三级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 四级下级人数</span></p><p><span>&nbsp;&nbsp;&nbsp; - 五级下级人数</span></p><p><span>&nbsp; - 累计支持：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计支持金额</span></p><p><span>&nbsp; - 今日支持：所输入的UID的团队内，所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计充值：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计充值金额</span></p><p><span>&nbsp; - 今日充值：所输入的UID的团队内，所选日期的累计支持金额</span></p><p><span>&nbsp; - 累计提现：所输入的UID的团队内，以所输入UID用户的注册时间为起点，到所选日期的累计提现成功的金额</span></p><p><span>&nbsp; - 今日提现：所输入的UID的团队内，所选日期的累计提现成功金额</span></p><p><span>&nbsp; - 点击累计提现、今日提现，跳转到提现数据详情页，查看提现用户的用户详情</span></p><p><span>&nbsp;&nbsp;&nbsp; - 提现数据详情页</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 筛选</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 输入具体的UID可查看具体的用户</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; - 如果从个人数据的提现金额里点进来，直接筛选出在数据看板上筛选所输入的UID</span></p><p><span>&nbsp;&nbsp; &nbsp;&nbsp; - 列表</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 上级UID</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 注册时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - VIP状态</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - VIP到期时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 是否正在支持</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 总充值</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 总提现</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 提现中</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 通用硬币余额</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 冻结硬币</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 体验硬币余额</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总数</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总硬币数</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 正在生效支持硬币数（硬币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持总硬币分红（硬币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 活跃值</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（法币）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（支持）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 个人业绩（看剧）</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 团队等级</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 上次登陆时间</span></p><p><span>&nbsp;&nbsp; &nbsp; &nbsp;&nbsp; - 支持裂变增长率</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u553" class="ax_default label">
+      <div id="u553" class="ax_default box_2">
         <div id="u553_div" class=""></div>
-        <div id="u553_text" class="text ">
-          <p><span>500.00</span></p>
+        <div id="u553_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
       <div id="u554" class="ax_default box_2">
         <div id="u554_div" class=""></div>
-        <div id="u554_text" class="text ">
-          <p><span>基础信息</span></p>
+        <div id="u554_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u555" class="ax_default box_2">
+      <div id="u555" class="ax_default refs-design-material">
         <div id="u555_div" class=""></div>
-        <div id="u555_text" class="text ">
-          <p><span>团队等级</span></p>
+        <div id="u555_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u556" class="ax_default box_2">
+      <div id="u556" class="ax_default refs-design-material">
         <div id="u556_div" class=""></div>
         <div id="u556_text" class="text ">
-          <p><span>Lv5</span></p>
+          <p><span>15:38</span></p>
         </div>
       </div>
 
-      <!-- Unnamed (矩形) -->
-      <div id="u557" class="ax_default box_2">
-        <div id="u557_div" class=""></div>
-        <div id="u557_text" class="text ">
-          <p><span>上次登录时间</span></p>
+      <!-- Unnamed (组合) -->
+      <div id="u557" class="ax_default" data-left="815" data-top="94" data-width="17" data-height="16">
+
+        <!-- Unnamed (图片 ) -->
+        <div id="u558" class="ax_default refs-design-material">
+          <img id="u558_img" class="img " src="images/数据看板/u70.png"/>
+          <div id="u558_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (图片 ) -->
+        <div id="u559" class="ax_default refs-design-material">
+          <img id="u559_img" class="img " src="images/数据看板/u71.png"/>
+          <div id="u559_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
         </div>
       </div>
 
-      <!-- Unnamed (矩形) -->
-      <div id="u558" class="ax_default box_2">
-        <div id="u558_div" class=""></div>
-        <div id="u558_text" class="text ">
-          <p><span>04/12/2026 14:25:12</span></p>
+      <!-- Unnamed (图片 ) -->
+      <div id="u560" class="ax_default refs-design-material">
+        <img id="u560_img" class="img " src="images/数据看板/u72.png"/>
+        <div id="u560_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
-      <!-- Unnamed (矩形) -->
-      <div id="u559" class="ax_default box_2">
-        <div id="u559_div" class=""></div>
-        <div id="u559_text" class="text ">
-          <p><span>通用硬币余额</span></p>
+      <!-- Unnamed (图片 ) -->
+      <div id="u561" class="ax_default refs-design-material">
+        <img id="u561_img" class="img " src="images/数据看板/u73.png"/>
+        <div id="u561_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
-      <!-- Unnamed (矩形) -->
-      <div id="u560" class="ax_default box_2">
-        <div id="u560_div" class=""></div>
-        <div id="u560_text" class="text ">
-          <p><span>12,500</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u561" class="ax_default box_2">
-        <div id="u561_div" class=""></div>
-        <div id="u561_text" class="text ">
-          <p><span>冻结硬币</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u562" class="ax_default box_2">
-        <div id="u562_div" class=""></div>
-        <div id="u562_text" class="text ">
-          <p><span>2,000</span></p>
+      <!-- Unnamed (图片 ) -->
+      <div id="u562" class="ax_default refs-design-material">
+        <img id="u562_img" class="img " src="images/数据看板/u74.png"/>
+        <div id="u562_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
@@ -416,31 +192,31 @@
       <div id="u563" class="ax_default box_2">
         <div id="u563_div" class=""></div>
         <div id="u563_text" class="text ">
-          <p><span>体验硬币余额</span></p>
+          <p><span>&lt;&nbsp; &nbsp;&nbsp; 用户详情</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
       <div id="u564" class="ax_default box_2">
         <div id="u564_div" class=""></div>
-        <div id="u564_text" class="text ">
-          <p><span>500</span></p>
+        <div id="u564_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u565" class="ax_default box_2">
+      <div id="u565" class="ax_default label">
         <div id="u565_div" class=""></div>
         <div id="u565_text" class="text ">
-          <p><span>硬币资产</span></p>
+          <p><span>UID：123456</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u566" class="ax_default box_2">
+      <div id="u566" class="ax_default label">
         <div id="u566_div" class=""></div>
         <div id="u566_text" class="text ">
-          <p><span>支持总数</span></p>
+          <p><span>上级UID：100001</span></p>
         </div>
       </div>
 
@@ -448,7 +224,7 @@
       <div id="u567" class="ax_default box_2">
         <div id="u567_div" class=""></div>
         <div id="u567_text" class="text ">
-          <p><span>128</span></p>
+          <p><span>注册时间</span></p>
         </div>
       </div>
 
@@ -456,7 +232,7 @@
       <div id="u568" class="ax_default box_2">
         <div id="u568_div" class=""></div>
         <div id="u568_text" class="text ">
-          <p><span>支持总硬币数</span></p>
+          <p><span>01/10/2026 10:28:36</span></p>
         </div>
       </div>
 
@@ -464,7 +240,7 @@
       <div id="u569" class="ax_default box_2">
         <div id="u569_div" class=""></div>
         <div id="u569_text" class="text ">
-          <p><span>128,000</span></p>
+          <p><span>VIP状态</span></p>
         </div>
       </div>
 
@@ -472,7 +248,7 @@
       <div id="u570" class="ax_default box_2">
         <div id="u570_div" class=""></div>
         <div id="u570_text" class="text ">
-          <p><span>正在生效支持硬币数</span></p>
+          <p><span>月卡</span></p>
         </div>
       </div>
 
@@ -480,7 +256,7 @@
       <div id="u571" class="ax_default box_2">
         <div id="u571_div" class=""></div>
         <div id="u571_text" class="text ">
-          <p><span>80,000</span></p>
+          <p><span>VIP到期时间</span></p>
         </div>
       </div>
 
@@ -488,7 +264,7 @@
       <div id="u572" class="ax_default box_2">
         <div id="u572_div" class=""></div>
         <div id="u572_text" class="text ">
-          <p><span>支持数据</span></p>
+          <p><span>01/10/2027</span></p>
         </div>
       </div>
 
@@ -496,7 +272,7 @@
       <div id="u573" class="ax_default box_2">
         <div id="u573_div" class=""></div>
         <div id="u573_text" class="text ">
-          <p><span>支持总硬币分红</span></p>
+          <p><span>是否正在支持</span></p>
         </div>
       </div>
 
@@ -504,63 +280,63 @@
       <div id="u574" class="ax_default box_2">
         <div id="u574_div" class=""></div>
         <div id="u574_text" class="text ">
-          <p><span>28,000</span></p>
+          <p><span>是</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
       <div id="u575" class="ax_default box_2">
         <div id="u575_div" class=""></div>
-        <div id="u575_text" class="text ">
-          <p><span>支持裂变增长率</span></p>
+        <div id="u575_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u576" class="ax_default box_2">
+      <div id="u576" class="ax_default label">
         <div id="u576_div" class=""></div>
         <div id="u576_text" class="text ">
-          <p><span>12.50%</span></p>
+          <p><span>总充值</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u577" class="ax_default box_2">
+      <div id="u577" class="ax_default label">
         <div id="u577_div" class=""></div>
         <div id="u577_text" class="text ">
-          <p><span>活跃值</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u578" class="ax_default box_2">
-        <div id="u578_div" class=""></div>
-        <div id="u578_text" class="text ">
-          <p><span>1,280</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u579" class="ax_default box_2">
-        <div id="u579_div" class=""></div>
-        <div id="u579_text" class="text ">
-          <p><span>个人业绩（法币）</span></p>
-        </div>
-      </div>
-
-      <!-- Unnamed (矩形) -->
-      <div id="u580" class="ax_default box_2">
-        <div id="u580_div" class=""></div>
-        <div id="u580_text" class="text ">
           <p><span>10,000.00</span></p>
         </div>
       </div>
 
       <!-- Unnamed (矩形) -->
-      <div id="u581" class="ax_default box_2">
+      <div id="u578" class="ax_default label">
+        <div id="u578_div" class=""></div>
+        <div id="u578_text" class="text ">
+          <p><span>总提现</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u579" class="ax_default label">
+        <div id="u579_div" class=""></div>
+        <div id="u579_text" class="text ">
+          <p><span>6,500.00</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u580" class="ax_default label">
+        <div id="u580_div" class=""></div>
+        <div id="u580_text" class="text ">
+          <p><span>提现中</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u581" class="ax_default label">
         <div id="u581_div" class=""></div>
         <div id="u581_text" class="text ">
-          <p><span>个人业绩（支持）</span></p>
+          <p><span>500.00</span></p>
         </div>
       </div>
 
@@ -568,7 +344,7 @@
       <div id="u582" class="ax_default box_2">
         <div id="u582_div" class=""></div>
         <div id="u582_text" class="text ">
-          <p><span>8,000.00</span></p>
+          <p><span>基础信息</span></p>
         </div>
       </div>
 
@@ -576,7 +352,7 @@
       <div id="u583" class="ax_default box_2">
         <div id="u583_div" class=""></div>
         <div id="u583_text" class="text ">
-          <p><span>个人业绩（看剧）</span></p>
+          <p><span>团队等级</span></p>
         </div>
       </div>
 
@@ -584,7 +360,7 @@
       <div id="u584" class="ax_default box_2">
         <div id="u584_div" class=""></div>
         <div id="u584_text" class="text ">
-          <p><span>2,000.00</span></p>
+          <p><span>Lv5</span></p>
         </div>
       </div>
 
@@ -592,6 +368,230 @@
       <div id="u585" class="ax_default box_2">
         <div id="u585_div" class=""></div>
         <div id="u585_text" class="text ">
+          <p><span>上次登录时间</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u586" class="ax_default box_2">
+        <div id="u586_div" class=""></div>
+        <div id="u586_text" class="text ">
+          <p><span>04/12/2026 14:25:12</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u587" class="ax_default box_2">
+        <div id="u587_div" class=""></div>
+        <div id="u587_text" class="text ">
+          <p><span>通用硬币余额</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u588" class="ax_default box_2">
+        <div id="u588_div" class=""></div>
+        <div id="u588_text" class="text ">
+          <p><span>12,500</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u589" class="ax_default box_2">
+        <div id="u589_div" class=""></div>
+        <div id="u589_text" class="text ">
+          <p><span>冻结硬币</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u590" class="ax_default box_2">
+        <div id="u590_div" class=""></div>
+        <div id="u590_text" class="text ">
+          <p><span>2,000</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u591" class="ax_default box_2">
+        <div id="u591_div" class=""></div>
+        <div id="u591_text" class="text ">
+          <p><span>体验硬币余额</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u592" class="ax_default box_2">
+        <div id="u592_div" class=""></div>
+        <div id="u592_text" class="text ">
+          <p><span>500</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u593" class="ax_default box_2">
+        <div id="u593_div" class=""></div>
+        <div id="u593_text" class="text ">
+          <p><span>硬币资产</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u594" class="ax_default box_2">
+        <div id="u594_div" class=""></div>
+        <div id="u594_text" class="text ">
+          <p><span>支持总数</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u595" class="ax_default box_2">
+        <div id="u595_div" class=""></div>
+        <div id="u595_text" class="text ">
+          <p><span>128</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u596" class="ax_default box_2">
+        <div id="u596_div" class=""></div>
+        <div id="u596_text" class="text ">
+          <p><span>支持总硬币数</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u597" class="ax_default box_2">
+        <div id="u597_div" class=""></div>
+        <div id="u597_text" class="text ">
+          <p><span>128,000</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u598" class="ax_default box_2">
+        <div id="u598_div" class=""></div>
+        <div id="u598_text" class="text ">
+          <p><span>正在生效支持硬币数</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u599" class="ax_default box_2">
+        <div id="u599_div" class=""></div>
+        <div id="u599_text" class="text ">
+          <p><span>80,000</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u600" class="ax_default box_2">
+        <div id="u600_div" class=""></div>
+        <div id="u600_text" class="text ">
+          <p><span>支持数据</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u601" class="ax_default box_2">
+        <div id="u601_div" class=""></div>
+        <div id="u601_text" class="text ">
+          <p><span>支持总硬币分红</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u602" class="ax_default box_2">
+        <div id="u602_div" class=""></div>
+        <div id="u602_text" class="text ">
+          <p><span>28,000</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u603" class="ax_default box_2">
+        <div id="u603_div" class=""></div>
+        <div id="u603_text" class="text ">
+          <p><span>支持裂变增长率</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u604" class="ax_default box_2">
+        <div id="u604_div" class=""></div>
+        <div id="u604_text" class="text ">
+          <p><span>12.50%</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u605" class="ax_default box_2">
+        <div id="u605_div" class=""></div>
+        <div id="u605_text" class="text ">
+          <p><span>活跃值</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u606" class="ax_default box_2">
+        <div id="u606_div" class=""></div>
+        <div id="u606_text" class="text ">
+          <p><span>1,280</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u607" class="ax_default box_2">
+        <div id="u607_div" class=""></div>
+        <div id="u607_text" class="text ">
+          <p><span>个人业绩（法币）</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u608" class="ax_default box_2">
+        <div id="u608_div" class=""></div>
+        <div id="u608_text" class="text ">
+          <p><span>10,000.00</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u609" class="ax_default box_2">
+        <div id="u609_div" class=""></div>
+        <div id="u609_text" class="text ">
+          <p><span>个人业绩（支持）</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u610" class="ax_default box_2">
+        <div id="u610_div" class=""></div>
+        <div id="u610_text" class="text ">
+          <p><span>8,000.00</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u611" class="ax_default box_2">
+        <div id="u611_div" class=""></div>
+        <div id="u611_text" class="text ">
+          <p><span>个人业绩（看剧）</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u612" class="ax_default box_2">
+        <div id="u612_div" class=""></div>
+        <div id="u612_text" class="text ">
+          <p><span>2,000.00</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (矩形) -->
+      <div id="u613" class="ax_default box_2">
+        <div id="u613_div" class=""></div>
+        <div id="u613_text" class="text ">
           <p><span>业绩</span></p>
         </div>
       </div>
